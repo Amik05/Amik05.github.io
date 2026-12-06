@@ -2,7 +2,7 @@ import Wave from "react-wavify";
 
 const WaveEffect = ({ darkMode }) => {
   return (
-    <div className="fixed bottom-0 left-0 right-0 h-70 pointer-events-none z-0 overflow-hidden">
+    <div className="fixed bottom-0 left-0 right-0 h-[22vh] sm:h-70 pointer-events-none z-0 overflow-hidden">
       <Wave
         fill={darkMode ? "rgba(255, 255, 255, 0.1)" : "rgba(255, 179, 0, 0.3)"}
         paused={false}
